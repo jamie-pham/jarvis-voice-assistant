@@ -3,3 +3,4 @@ __pycache__/
 jarvis.log
 *.pyc
 .DS_Store
+voices/
